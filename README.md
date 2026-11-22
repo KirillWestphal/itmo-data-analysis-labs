@@ -12,7 +12,7 @@
 | № | Тема | Папка | Статус |
 |---|---|---|---|
 | 1 | Иерархический кластерный анализ | [`lab1_hierarchical/`](lab1_hierarchical/) | готово |
-| 2 | k-means | `lab2_kmeans/` | в работе |
+| 2 | k-means | [`lab2_kmeans/`](lab2_kmeans/) | готово |
 | 3 | DBSCAN | `lab3_dbscan/` | в работе |
 | 4 | Сравнительный дашборд по лабам 1–3 | `lab4_dashboard/` | в работе |
 

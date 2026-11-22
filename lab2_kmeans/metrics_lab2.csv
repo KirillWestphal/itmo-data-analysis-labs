@@ -1,0 +1,2 @@
+algorithm,k,silhouette,davies_bouldin,calinski_harabasz,inertia
+kmeans,4,0.7265095702205504,0.43292949673729914,720.1028769974249,423.1440507698079
